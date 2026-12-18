@@ -160,7 +160,7 @@ All modules are maintained in dedicated standalone repositories linked here as G
 ### ☎️ Native ARM64 FXS Telephony, H.248 Voice Gateway & Optional Retro 56k Dial-Up
 | Submodule | Standalone Repository | Key Selling Points | License |
 | :--- | :--- | :--- | :---: |
-| `rtl9617c-fxs` | [crysister/rtl9617c-fxs](https://github.com/crysister/rtl9617c-fxs/blob/main/README_EN.md) | Native ARM64 `Le9641`/`Le9643` ZSI & `PEF31001` PCM driver (`/dev/fxs0` + ALSA `hw:0,0`, **0% PE0/PE1 usage**, auto-disabled on PT1500-H01), `fxs-bridge` tools, 3-tab LuCI dashboard, plus **optional pure-C11 zero-Python H.248/MEGACO carrier voice gateway (`rtl9617c-fxs-h248`)** and **unselected-by-default retro 56k V.92/V.90 dial-up PPP server (`rtl9617c-fxs-v90d`)** | GPL-2.0 |
+| `rtl9617c-fxs` | [hzdrro/rtl9617c-fxs](https://github.com/hzdrro/rtl9617c-fxs/blob/main/README_EN.md) | Native ARM64 `Le9641`/`Le9643` ZSI & `PEF31001` PCM driver (`/dev/fxs0` + ALSA `hw:0,0`, **0% PE0/PE1 usage**, auto-disabled on PT1500-H01), `fxs-bridge` tools, 3-tab LuCI dashboard, plus **optional pure-C11 zero-Python H.248/MEGACO carrier voice gateway (`rtl9617c-fxs-h248`)** and **unselected-by-default retro 56k V.92/V.90 dial-up PPP server (`rtl9617c-fxs-v90d`)** | GPL-2.0 |
 
 ---
 

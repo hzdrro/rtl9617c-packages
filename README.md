@@ -160,7 +160,7 @@ flowchart TB
 ### ☎️ 原生 ARM64 电话口、H.248 语音网关与可选 56k 复古拨号
 | 模块目录 | 独立子仓库 | 核心卖点与说明 | 协议 |
 | :--- | :--- | :--- | :---: |
-| `rtl9617c-fxs` | [crysister/rtl9617c-fxs](https://github.com/crysister/rtl9617c-fxs) | 原生 ARM64 `Le9641`/`Le9643` ZSI 与 `PEF31001` PCM 驱动（`/dev/fxs0` + ALSA `hw:0,0`，**PE0/PE1 零占用**，PT1500-H01 自动屏蔽）、`fxs-bridge` 诊断工具、LuCI 三标签页管理面板，以及**可选纯 C11 零 Python H.248/MEGACO 固话语音网关（`rtl9617c-fxs-h248`）**与**默认不勾选的复古 56k V.92/V.90 拨号 PPP 服务器（`rtl9617c-fxs-v90d`）** | GPL-2.0 |
+| `rtl9617c-fxs` | [hzdrro/rtl9617c-fxs](https://github.com/hzdrro/rtl9617c-fxs) | 原生 ARM64 `Le9641`/`Le9643` ZSI 与 `PEF31001` PCM 驱动（`/dev/fxs0` + ALSA `hw:0,0`，**PE0/PE1 零占用**，PT1500-H01 自动屏蔽）、`fxs-bridge` 诊断工具、LuCI 三标签页管理面板，以及**可选纯 C11 零 Python H.248/MEGACO 固话语音网关（`rtl9617c-fxs-h248`）**与**默认不勾选的复古 56k V.92/V.90 拨号 PPP 服务器（`rtl9617c-fxs-v90d`）** | GPL-2.0 |
 
 ---
 

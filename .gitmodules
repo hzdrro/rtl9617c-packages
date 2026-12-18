@@ -36,7 +36,7 @@
 	branch = package
 [submodule "rtl9617c-fxs"]
 	path = rtl9617c-fxs
-	url = https://github.com/crysister/rtl9617c-fxs.git
+	url = https://github.com/hzdrro/rtl9617c-fxs.git
 	branch = main
 [submodule "luci-app-rtl9617c-iptv-v2"]
 	path = luci-app-rtl9617c-iptv-v2
